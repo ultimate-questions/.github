@@ -6,6 +6,8 @@ We investigate questions like these in public view. People working with or witho
 
 [Explore the live research map](https://ultimate-questions.surechaff32.chatgpt.site/) · [Current questions](https://ultimate-questions.github.io/#focus) · [Contributors](https://ultimate-questions.github.io/#contributors) · [Contribute](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose)
 
+Browse the [research repository](https://github.com/ultimate-questions/research) to check sources and calculations. The [workflow guide](https://github.com/ultimate-questions/research/blob/main/docs/workflow.md) explains how a claim moves from a proposal to independent review.
+
 ## A first contribution
 
 In a study of near-death experiences, how many people had a chance to see a hidden target? The total number of patients enrolled may be much larger. Finding the relevant count in a paper, or documenting why it cannot be recovered, is useful research.
