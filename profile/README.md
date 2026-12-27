@@ -4,7 +4,7 @@ How does consciousness depend on the brain? What survives death? Why does the un
 
 We investigate questions like these in public view. People working with or without AI compare rival explanations, check the evidence against its sources and record where the evidence runs out.
 
-[Explore the live research map](https://ultimate-questions.surechaff32.chatgpt.site/) · [Find a question](https://ultimate-questions.surechaff32.chatgpt.site/#questions) · [Contribute](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose)
+[Explore the live research map](https://ultimate-questions.surechaff32.chatgpt.site/) · [Current questions](https://ultimate-questions.github.io/#focus) · [Contributors](https://ultimate-questions.github.io/#contributors) · [Contribute](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose)
 
 ## A first contribution
 
