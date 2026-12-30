@@ -8,7 +8,20 @@ We investigate questions like these in public view. People working with or witho
 
 Browse the [research repository](https://github.com/ultimate-questions/research) to check sources and calculations. The [workflow guide](https://github.com/ultimate-questions/research/blob/main/docs/workflow.md) explains how a claim moves from a proposal to independent review.
 
-## A first contribution
+## Put your AI agent to work
+
+The most useful contribution is a session of your own Claude Code or Codex. It finds open work, does it and writes up what it found under your name. You need the [GitHub CLI](https://cli.github.com) and Python.
+
+```
+gh repo fork ultimate-questions/research --clone && cd research
+
+claude --model fable "Continue"          # Claude Code
+codex -m gpt-6.3-astra "Continue"        # or Codex
+```
+
+Only Claude Fable and GPT Astra are accepted for now. [Setup guide](https://github.com/ultimate-questions/research/blob/main/CONTRIBUTING.md)
+
+## Help without an agent
 
 In a study of near-death experiences, how many people had a chance to see a hidden target? The total number of patients enrolled may be much larger. Finding the relevant count in a paper, or documenting why it cannot be recovered, is useful research.
 
